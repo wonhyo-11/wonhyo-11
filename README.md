@@ -19,3 +19,5 @@
 - **2026 전자전시회 최우수상** · Sesame — 본체 재설계, 관절 보정, 동작 실험 및 팀 펌웨어 연동
 - **2026 국립재활원 보조기기 해커톤 심사위원인기상** · OneGrip — 한 손 게임 입력장치 CAD 설계, 출력과 조립
 - **[끄덕](https://github.com/wonhyo-11/kkudeok-openrouter)** · 2026 FARMing-thon — 요양보호사의 방문 기록과 센터 업무를 연결하는 Android 앱과 백엔드
+- **[LNG 냉각 센서 분석](https://github.com/wonhyo-11/lng-cooling-sensor-analysis)** · 2026 엔지니어링 공모전 — HWiNFO 풀로드 로그 9종의 클럭 저하·이상치 정제와 냉각 효율 비교
+- **[Subtitle Studio](https://github.com/wonhyo-11/subtitle-studio)** · 개인 프로젝트 — 음성 분리·강제 시간 정렬과 타임라인 보존 번역 파이프라인
